@@ -17,7 +17,7 @@
 - 🎓 **CS @ UNNC '26** — BSc Hons Computer Science, GPA 3.93/4.0
 - 🤖 **Building AI Agents & LLM Systems** — from research prototypes to production
 - 🏢 **Algorithm R&D Intern @ JD.com** — Led AI agent development with LangChain + Qwen 3.5, deployed into production
-- 🔬 **Research:** Multi-agent coordination, RL-based path planning, RAG for medical devices, multi-modal puzzle solving with BERT & LLMs
+- 🔬 **Research:** LLM-to-BDI agent pipeline, multi-agent coordination, RL-based path planning, RAG for medical devices, multi-modal puzzle solving with BERT & LLMs
 - 🏆 MCM/ICM Honorable Mention | China Future Financial Analyst Top 100 (Top 1 in Zhejiang)
 
 ---
