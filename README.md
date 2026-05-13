@@ -1,6 +1,8 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=3B82F6&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Yiwei+Li+%F0%9F%91%8B;CS+%40+UNNC+'26;Building+AI+Agents+%26+LLM+Systems)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=2000&color=3B82F6&center=true&vCenter=true&random=false&width=435&lines=Hi%2C+I'm+Yiwei+LI+%F0%9F%91%8B)](https://git.io/typing-svg)
+
+<img width="400" src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" />
 
 <a href="mailto:lywyoyo0318@outlook.com"><img src="https://img.shields.io/badge/Email-lywyoyo0318%40outlook.com-0078D4?style=flat&logo=microsoft-outlook&logoColor=white" /></a>
 <img src="https://img.shields.io/badge/WeChat-Yeeeev--07C160?style=flat&logo=wechat&logoColor=white" />
@@ -12,45 +14,48 @@
 
 ### About Me
 
-I'm a Computer Science student at the University of Nottingham Ningbo China, focused on
-AI agents, LLM systems, and building practical tools that bridge research and production.
-I enjoy architecting end-to-end solutions — from data pipelines and model training to
-deployed applications.
+- 🎓 **CS @ UNNC '26** — BSc Hons Computer Science, GPA 3.93/4.0
+- 🤖 **Building AI Agents & LLM Systems** — from research prototypes to production
+- 🏢 **Algorithm R&D Intern @ JD.com** — Led AI agent development with LangChain + Qwen 3.5, deployed into production
+- 🔬 **Research:** Multi-agent coordination, RL-based path planning, RAG for medical devices, multi-modal puzzle solving with BERT & LLMs
+- 🏆 MCM/ICM Honorable Mention | China Future Financial Analyst Top 100 (Top 1 in Zhejiang)
 
-Current research interests: multi-agent coordination, RL-based optimization, and RAG
-systems for domain-specific knowledge work.
+---
 
 ### Tech Stack
 
-[![Tech Stack](https://skillicons.dev/icons?i=python,java,cpp,c,bash,git,docker,linux,anaconda,pytorch,tensorflow,opencv,sklearn,fastapi,flask,langchain,mysql,sqlite,latex,vscode,obsidian,notion,stackoverflow)](https://skillicons.dev)
+**Languages & Tools**
+
+[![Skills](https://skillicons.dev/icons?i=python,java,cpp,c,bash,git,docker,linux,anaconda,pytorch,tensorflow,opencv,sklearn,fastapi,flask,langchain,django,mysql,sqlite,mongodb,latex,vscode,obsidian,notion,stackoverflow,idea,pycharm,r,matlab,d3,gitlab,vim,ubuntu,powershell,ai,ps,htmx)](https://skillicons.dev)
+
+**AI Models & Platforms**
+
+<img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat&logo=deepseek&logoColor=white" />
+<img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=flat&logo=google&logoColor=white" />
+<img src="https://img.shields.io/badge/Meta_Llama-0467DF?style=flat&logo=meta&logoColor=white" />
+<img src="https://img.shields.io/badge/Qwen-615DFA?style=flat&logo=alibabacloud&logoColor=white" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat&logo=huggingface&logoColor=black" />
+<img src="https://img.shields.io/badge/Scrapy-60A839?style=flat&logo=scrapy&logoColor=white" />
 
 ---
 
 ### GitHub Stats
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=daidaibunny&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=daidaibunny&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=daidaibunny&show_icons=true&theme=radical&hide_border=true&count_private=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=daidaibunny&layout=compact&theme=radical&hide_border=true&langs_count=8" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=daidaibunny&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=daidaibunny&theme=radical&hide_border=true" />
 </div>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=daidaibunny&theme=tokyo-night&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=daidaibunny&theme=github-light&hide_border=true" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=daidaibunny&theme=tokyo-night&hide_border=true" />
-  </picture>
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=daidaibunny&theme=react-dark&hide_border=true&area=true&radius=8" />
 </div>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=daidaibunny&theme=onestar&no-frame=true&column=7&margin-w=8" />
-</div>
-
----
-
-<div align="center">
-  <sub>Built with ❤️ using open-source tools</sub>
+  <img src="https://github-profile-trophy.vercel.app/?username=daidaibunny&theme=radical&no-frame=true&column=7&margin-w=8" />
 </div>
