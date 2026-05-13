@@ -22,9 +22,9 @@
 
 ---
 
-### Tech Stack
+### Partner
 
-[![Skills](https://skillicons.dev/icons?i=python,java,cpp,c,bash,git,docker,linux,anaconda,pytorch,tensorflow,opencv,sklearn,fastapi,flask,langchain,django,mysql,sqlite,mongodb,latex,vscode,obsidian,notion,stackoverflow,idea,pycharm,r,matlab,d3,gitlab,vim,ubuntu,powershell,ai,ps,htmx)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=python,java,cpp,c,js,ts,html,css,pytorch,tensorflow,opencv,sklearn,fastapi,flask,django,mysql,sqlite,mongodb,docker,git,bash,linux,ubuntu,powershell,npm,vscode,pycharm,idea,vim,gitlab,anaconda,figma,ps,ai,md,notion,obsidian,latex,matlab,r,d3,unity,htmx,stackoverflow&perline=15)](https://skillicons.dev)
 
 ---
 
