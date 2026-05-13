@@ -26,10 +26,10 @@
 ### Partner
 
 <p align="center">
-  <img src="https://img.shields.io/badge/GPT--4o-412991?style=flat&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude-d97757?style=flat&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat&logo=deepseek&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat&logo=google&logoColor=white" />
+  <img height="32" src="https://cdn.simpleicons.org/openai/412991" />&nbsp;
+  <img height="32" src="https://cdn.simpleicons.org/anthropic/d97757" />&nbsp;
+  <img height="32" src="https://cdn.simpleicons.org/deepseek/4D6BFE" />&nbsp;
+  <img height="32" src="https://cdn.simpleicons.org/google/4285F4" />
 </p>
 
 [![Skills](https://skillicons.dev/icons?i=python,java,cpp,c,js,ts,html,css,pytorch,tensorflow,opencv,sklearn,fastapi,flask,django,mysql,sqlite,mongodb,docker,git,bash,linux,ubuntu,powershell,npm,vscode,pycharm,idea,vim,gitlab,anaconda,figma,ps,ai,md,notion,obsidian,latex,matlab,r,d3,unity,htmx,stackoverflow&perline=15)](https://skillicons.dev)
