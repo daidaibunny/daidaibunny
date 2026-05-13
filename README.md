@@ -19,10 +19,18 @@
 - 🏢 **Algorithm R&D Intern @ JD.com** — Led AI agent development with LangChain + Qwen 3.5, deployed into production
 - 🔬 **Research:** LLM-to-BDI agent pipeline, multi-agent coordination, RL-based path planning, RAG for medical devices, multi-modal puzzle solving with BERT & LLMs
 - 🏆 MCM/ICM Honorable Mention | China Future Financial Analyst Top 100 (Top 1 in Zhejiang)
+- 📫 **Reach me:** [lywyoyo0318@outlook.com](mailto:lywyoyo0318@outlook.com) — always happy to chat about AI agents, LLMs, or anything interesting!
 
 ---
 
 ### Partner
+
+<p align="center">
+  <img src="https://img.shields.io/badge/GPT--4o-412991?style=flat&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-d97757?style=flat&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat&logo=deepseek&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat&logo=google&logoColor=white" />
+</p>
 
 [![Skills](https://skillicons.dev/icons?i=python,java,cpp,c,js,ts,html,css,pytorch,tensorflow,opencv,sklearn,fastapi,flask,django,mysql,sqlite,mongodb,docker,git,bash,linux,ubuntu,powershell,npm,vscode,pycharm,idea,vim,gitlab,anaconda,figma,ps,ai,md,notion,obsidian,latex,matlab,r,d3,unity,htmx,stackoverflow&perline=15)](https://skillicons.dev)
 
