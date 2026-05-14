@@ -26,10 +26,13 @@
 ### Partner
 
 <p align="center">
-  <img height="32" src="https://cdn.simpleicons.org/openai/412991" />&nbsp;
-  <img height="32" src="https://cdn.simpleicons.org/anthropic/d97757" />&nbsp;
-  <img height="32" src="https://cdn.simpleicons.org/deepseek/4D6BFE" />&nbsp;
-  <img height="32" src="https://cdn.simpleicons.org/google/4285F4" />
+  <img height="32" src="assets/openai.svg" />&nbsp;
+  <img height="32" src="assets/anthropic.svg" />&nbsp;
+  <img height="32" src="assets/deepseek.svg" />&nbsp;
+  <img height="32" src="assets/google.svg" />&nbsp;
+  <img height="32" src="assets/kimi.svg" />&nbsp;
+  <img height="32" src="assets/openclaw.svg" />&nbsp;
+  <img height="32" src="assets/hermes.svg" />
 </p>
 
 [![Skills](https://skillicons.dev/icons?i=python,java,cpp,c,js,ts,html,css,pytorch,tensorflow,opencv,sklearn,fastapi,flask,django,mysql,sqlite,mongodb,docker,git,bash,linux,ubuntu,powershell,npm,vscode,pycharm,idea,vim,gitlab,anaconda,figma,ps,ai,md,notion,obsidian,latex,matlab,r,d3,unity,htmx,stackoverflow&perline=15)](https://skillicons.dev)
