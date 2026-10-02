@@ -14,7 +14,8 @@
 
 ### About Me
 
-- 🎓 **CS @ UNNC '26** — BSc Hons Computer Science, GPA 3.93/4.0
+- 🎓 **University of Nottingham (UoN) '26** — BSc Hons Computer Science,
+  Top 1% · Outstanding Graduate
 - 🤖 **Building AI Agents & LLM Systems** — from research prototypes to production
 - 🏢 **Algorithm R&D Intern @ JD.com** — Led AI agent development with LangChain + Qwen 3.5, deployed into production
 - 🔬 **Research:** LLM-to-BDI agent pipeline, multi-agent coordination, RL-based path planning, RAG for medical devices, multi-modal puzzle solving with BERT & LLMs
